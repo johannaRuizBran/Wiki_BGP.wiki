@@ -1,3 +1,5 @@
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/BGP_FSM.svg/1200px-BGP_FSM.svg.png)
+
 ## Entre algunas de las características que posee este protocolo y de las cuales se poseen mayor fortaleza en su implementación, se encuentran las siguiente:
 
 * Posee grandes capacidades para la realización de ruteo interautónomo, Intrautónomo y de pasc. 
