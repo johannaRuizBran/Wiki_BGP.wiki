@@ -1,0 +1,10 @@
+## Entre algunas de las características que posee este protocolo y de las cuales se poseen mayor fortaleza en su implementación, se encuentran las siguiente:
+
+* Posee grandes capacidades para la realización de ruteo interautónomo, Intrautónomo y de pasc. 
+* Posee soporte para VLSM, CIDR y sumarización.
+* Realiza actualizaciones por disparo cada vez que se detecta un cambio en la red.
+* Posee granularidad en la selección del camino mediante el uso de atributos.
+* Mediante el uso de atributos, se puede manipular el flujo de tráfico de datos.
+* Actualizaciones.
+* Puede ser implementado de diversas formas (entre AS y dentro de una AS).
+* Uso de TCP para sesiones.
