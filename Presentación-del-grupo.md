@@ -1,5 +1,7 @@
 ![](https://www.tec.ac.cr/sites/default/files/media/branding/logo-tec.png)
-Instituto Tecnológico de Costa Rica
+
+
+Tecnológico de Costa Rica
 Ingeniería en Computación 
  
 REDES
