@@ -8,3 +8,7 @@
 * Actualizaciones.
 * Puede ser implementado de diversas formas (entre AS y dentro de una AS).
 * Uso de TCP para sesiones.
+
+Links utilizados:
+http://analisisbgp.blogspot.com/2012/01/analisis-del-protocolo-bgp.html
+https://www.eduangi.org/node372.html
