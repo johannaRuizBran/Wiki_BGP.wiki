@@ -2,3 +2,8 @@
 * Características de BGP. (2018). Retrieved from https://www.eduangi.org/node372.html
 * Analisis de BGP. (2012, January 23). Retrieved from http://analisisbgp.blogspot.com/2012/01/analisis-del-protocolo-bgp.html
 * BGP Best Path Selection Algorithm. (2017, September 26). Retrieved from https://www.cisco.com/c/en/us/support/docs/ip/border-gateway-protocol-bgp/13753-25.html
+* Krijestorac, S., Beck, M., & Bagby, J. (2011). Border Gateway Protocols. In Proceedings of The IAJC-ASEE International Conference, paper (Vol. 106).
+* Tecnologías, S., Routing, I. and Troubleshooting, N. (2018). Algoritmo de selección del mejor trayecto BGP. [online] Cisco. Available at: https://www.cisco.com/c/es_mx/support/docs/ip/border-gateway-protocol-bgp/13753-25.html [Accessed 5 May 2018].
+* Tecnologías, S., Routing, I. and Troubleshooting, N. (2018). Algoritmo de selección del mejor trayecto BGP. [online] Cisco. Available at: https://www.cisco.com/c/es_mx/support/docs/ip/border-gateway-protocol-bgp/13753-25.html [Accessed 5 May 2018].
+* Tecnologías, S., Routing, I. and Troubleshooting, N. (2018). Algoritmo de selección del mejor trayecto BGP. [online] Cisco. Available at: https://www.cisco.com/c/es_mx/support/docs/ip/border-gateway-protocol-bgp/13753-25.html [Accessed 5 May 2018].
+* Tecnologías, S., Routing, I. and Troubleshooting, N. (2015). Algoritmo de selección del mejor trayecto BGP. [online] Cisco. Available at: https://www.cisco.com/c/es_mx/support/docs/ip/border-gateway-protocol-bgp/13753-25.html [Accessed 5 May 2018].
