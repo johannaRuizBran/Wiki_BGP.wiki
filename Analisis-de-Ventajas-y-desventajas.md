@@ -12,6 +12,7 @@
             <li>sumarizaion</li>
         </ul>
     </li>
+    <li>Una de las mayores ventajas de BGP es que los usuarios corporativos pueden establecer conexiones flexibles entre su red corporativa y múltiples proveedores de servicios de Internet (ISP)</li>
 </ul>
 
    
@@ -19,4 +20,5 @@
 <ul> 
        <li>los routers BGP publican las rutas conocidas de un igual BGP a todos sus otros iguales BGP. Por ejemplo, las rutas conocidas a través de EBGP con un ISP se volverán a publicar a los iguales IBGP lo cual podria ocacionar vulnerabilidades o puertas de acceso para ataques de red o conecciones malintencionada.         
  </li>
+<li>Se ha descubierto que BGP es vulnerable a ataques y configuraciones incorrectas. El problema es que BGP depende de la información para actualizar las tablas de enrutamiento.</li>
 </ul>
