@@ -13,6 +13,6 @@
 
 Links utilizados:
 
-http://analisisbgp.blogspot.com/2012/01/analisis-del-protocolo-bgp.html
+1. http://analisisbgp.blogspot.com/2012/01/analisis-del-protocolo-bgp.html
 
-https://www.eduangi.org/node372.html
+2. https://www.eduangi.org/node372.html
