@@ -1,1 +1,4 @@
-# Titulo
+## **¿Cómo funciona el algoritmo BGP?**
+# El algoritmo BGP decide cuál es la mejor trayectoria que se debe utilizar para la instalación de la tabla de ruteo de IP y para el reenvío de tráfico. El BGP asigna la primera trayectoria válida como la mejor trayectoria actual, este compara la mejor trayectoria con la trayectoria siguiente en la lista de trayectorias válidas, hasta que alcanza el final de la lista. 
+# El algoritmo se utiliza para elegir e instalar las mejores rutas en la tabla de enrutamiento del enrutador, para esto, tiene que comparar las múltiples tablas de enrutamiento BGP y elegir la ruta óptima en el enrutador. ( Debido a que la tabla incluye múltiples rutas y porque el enrutador BGP puede recibir numerosas copias de esas rutas de varios proveedores).
+# La lista de los criterios de selección de la mejor ruta se presenta a continuación en el mismo orden en que BGP los utiliza para seleccionar las rutas óptimas que se inyectarán en la tabla de enrutamiento de IP:
