@@ -18,6 +18,6 @@ Atributo discriminador de múltiples salidas:
 * **Rutas externas:** Este criterio selecciona la primera ruta recibida (si existen varias rutas)
 ID de enrutador más bajo: Este criterio selecciona la ruta que se conecta al enrutador BGP que tiene la ID de enrutador más baja.
 * **Lista de clústeres mínimos:** Este criterio selecciona la ruta con la longitud mínima de la lista de clústeres. (en caso de mismo ID de enrutador u originador).
-* **Dirección del vecino más bajo: **Este criterio selecciona la ruta, que se origina en la dirección más baja del vecino
+* **Dirección del vecino más bajo:** Este criterio selecciona la ruta, que se origina en la dirección más baja del vecino
 
 BGP está diseñado para intercambiar información de enrutamiento y alcance entre sistemas. Cada speaker de BGP, que se llama un "peer", y este intercambia información de enrutamiento con sus compañeros vecinos en forma de anuncios de prefijo de red. Este analiza todos los datos y establece uno de sus pares como la siguiente parada, para reenviar paquetes para un determinado destino. BGP es responsable de determinar la ruta más adecuada según la información recopilada y la política de enrutamiento de una organización, que se basa en el costo, la fiabilidad, la velocidad, etc.
