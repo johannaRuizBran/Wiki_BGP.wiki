@@ -2,9 +2,10 @@
 
 
 Tecnológico de Costa Rica
+
 Ingeniería en Computación 
  
-REDES
+Curso: REDES
  
 Estudiantes:
 
