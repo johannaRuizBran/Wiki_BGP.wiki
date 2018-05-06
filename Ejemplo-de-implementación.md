@@ -1,6 +1,7 @@
 La conexión entre países puede ser bgp para intercambiar direcciones de red "LAN" que tengan los mismos. Si lo anterior se hace mediante BGP, se puede lograr tener un resultado escalable, estable y simple entre los routers porque estos se pueden mantener en comunicación de manera dinámica al pasar sus direcciones ip del uno al otro. 
 ## Ejemplo de configuracion simple del BGP
 ++R1++
+
 enable
 
 configure terminal
